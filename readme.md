@@ -1,19 +1,19 @@
- Loan Approval Prediction API (Flask + ML)
+ Loan Approval API (Flask + ML)
 
 This project is a simple *Machine Learning API* built using *Flask*.  
 It predicts whether a loan will be approved (1) or rejected (0) based on input features like Income, Credit_Score, and Loan_Amount.
 
 ---
 
-## 🚀 Features
+##  Features
 - /train → Train the ML model on uploaded dataset (CSV file)  
 - /test → Evaluate the trained model on uploaded test dataset (CSV file) and return accuracy  
 - /predict → Predict loan approval status from a given JSON object  
 
 ---
 
-## 📂 Project Structure
-LoanPrediction/
+##  Project Structure
+Loan_approvad/
 │── app.py # Flask backend
 │── requirements.txt # Python dependencies
 │── datasets/
@@ -28,7 +28,7 @@ Copy code
 
 ---
 
-## 📊 Dataset Format
+##  Dataset Format
 CSV files should contain these columns:
 - Income  
 - Credit_Score  
@@ -124,3 +124,4 @@ Scikit-learn
 Pandas
 
 Pickle
+
